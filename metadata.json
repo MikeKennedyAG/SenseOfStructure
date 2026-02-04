@@ -1,0 +1,6 @@
+
+{
+  "name": "Sense of Structure - Document Breakdown Analysis",
+  "description": "Upload your documents to breakdown on a clause or rule level, intended for legal agreements and regulations. High-fidelity layout-aware parsing using Gemini models.",
+  "requestFramePermissions": []
+}
